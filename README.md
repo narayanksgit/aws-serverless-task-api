@@ -51,10 +51,10 @@ AWS Lambda uses an IAM execution role for database access and Amazon CloudWatch 
 
 ## Screenshots
 
-- [API Gateway Routes](screenshots/api-gateway-routes.png)
-- [DynamoDB Table](screenshots/dynamodb-table.png)
+- [API Gateway Routes](screenshots/api-gateway2.png) 
+- [DynamoDB Table](screenshots/dynamodbtable.png)
 - [API Testing using cURL](screenshots/api-testing.png)
-- [CloudWatch Logs](screenshots/cloudwatch-logs.png)
+- [CloudWatch Logs](screenshots/cloudwatch.png)
 
 ## Technologies
 
