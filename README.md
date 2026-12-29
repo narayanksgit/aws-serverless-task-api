@@ -65,3 +65,6 @@ AWS | Python | Boto3 | HTTP API | NoSQL | IAM | CloudWatch
 Hands-on implementation of AWS serverless architecture to demonstrate API integration, event-driven computing, database operations, security and monitoring.
 
 This project was implemented as a learning and portfolio lab. The API was tested without client authentication and is not intended for production use.
+
+## Author
+Narayana KS
